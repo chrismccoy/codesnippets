@@ -1,0 +1,187 @@
+@tailwind base;
+@tailwind components;
+
+.btn {
+  @apply inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-lg border border-transparent px-3.5 py-1.5 text-sm font-medium;
+}
+.btn-primary {
+  @apply bg-brand-600 text-white hover:bg-brand-700;
+}
+.btn-quiet {
+  @apply border-slate-200 bg-white text-slate-600 hover:bg-slate-50 hover:text-slate-900;
+}
+.btn-sm {
+  @apply gap-1.5 rounded-md px-2.5 py-1 text-xs;
+}
+.btn:disabled {
+  @apply cursor-not-allowed opacity-50;
+}
+.btn-disabled {
+  @apply cursor-not-allowed border-slate-200 bg-slate-50 text-slate-300 hover:bg-slate-50 hover:text-slate-300;
+}
+
+.card {
+  @apply rounded-xl border border-slate-200 bg-white shadow-sm;
+}
+.card-head {
+  @apply flex items-center gap-2.5 border-b border-slate-200 px-4 py-3 text-[13px] font-semibold text-slate-900;
+}
+.card-body {
+  @apply p-4;
+}
+
+.pill {
+  @apply inline-flex items-center gap-1.5 rounded-full bg-slate-100 px-2.5 py-0.5 text-[11.5px] font-semibold tabular-nums text-slate-600;
+}
+.chip {
+  @apply inline-flex items-center gap-1.5 rounded-md bg-slate-100 px-2 py-0.5 text-[11.5px] text-slate-500;
+}
+.chip-brand {
+  @apply bg-indigo-50 text-indigo-700;
+}
+.chip-brand i {
+  @apply text-indigo-400;
+}
+.chip .fa-hashtag {
+  @apply text-slate-400;
+}
+
+.input {
+  @apply w-full rounded-lg border border-slate-200 bg-slate-50 px-3 py-1.5 text-sm text-slate-800 placeholder:text-slate-400 focus:border-brand-500 focus:bg-white focus:outline-none;
+}
+
+.empty {
+  @apply rounded-xl border border-dashed border-slate-300 bg-white px-6 py-16 text-center;
+}
+
+.pub-header-sticky {
+  @apply sticky top-0 z-10 border-b border-slate-200 bg-white/80 backdrop-blur-sm;
+}
+.pub-main {
+  @apply mx-auto max-w-[1120px] px-5 py-7 pb-14;
+}
+.pub-foot {
+  @apply mx-auto flex max-w-[1120px] items-center justify-center gap-2 px-5 pb-10 text-[11.5px] text-slate-400;
+}
+.pub-head {
+  @apply mb-[18px] flex flex-wrap items-end justify-between gap-4;
+}
+
+.meta-row {
+  @apply mt-4 flex flex-wrap gap-1.5 border-t border-slate-100 pt-4;
+}
+.meta-row .chip {
+  @apply bg-slate-100 text-slate-600;
+}
+.meta-row .chip i {
+  @apply text-slate-500;
+}
+.meta-row .chip-brand {
+  @apply bg-indigo-50 text-indigo-700;
+}
+.meta-row .chip-brand i {
+  @apply text-indigo-400;
+}
+.act-row {
+  @apply mt-4 flex flex-wrap gap-2;
+}
+
+.pager {
+  @apply mt-8 flex flex-wrap items-center justify-center gap-2 text-sm text-slate-500;
+}
+.pager-status {
+  @apply px-2 tabular-nums;
+}
+
+@tailwind utilities;
+
+@layer base {
+  [hidden] {
+    display: none !important;
+  }
+}
+
+@media print {
+  .print-hidden {
+    display: none !important;
+  }
+
+  body,
+  main {
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  pre {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+    border: 1px solid #ccc !important;
+    box-shadow: none !important;
+    margin: 0 !important;
+    width: 100% !important;
+    overflow: visible !important;
+    white-space: pre-wrap;
+    word-break: break-all;
+  }
+}
+
+code[class*="language-"],
+pre[class*="language-"] {
+  color: #334155;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas,
+    "Liberation Mono", monospace;
+  font-size: 13px;
+  line-height: 1.6;
+  tab-size: 2;
+  hyphens: none;
+  white-space: pre;
+  word-spacing: normal;
+  word-break: normal;
+}
+.token.comment,
+.token.prolog,
+.token.doctype,
+.token.cdata {
+  color: #94a3b8;
+  font-style: italic;
+}
+.token.string,
+.token.attr-value,
+.token.char,
+.token.inserted {
+  color: #0f766e;
+}
+.token.keyword,
+.token.builtin,
+.token.class-name,
+.token.selector,
+.token.important {
+  color: #4338ca;
+  font-weight: 600;
+}
+.token.function,
+.token.atrule {
+  color: #7c3aed;
+}
+.token.number,
+.token.boolean,
+.token.constant,
+.token.symbol,
+.token.regex {
+  color: #b45309;
+}
+.token.operator,
+.token.punctuation,
+.token.entity,
+.token.url {
+  color: #64748b;
+}
+.token.tag,
+.token.attr-name,
+.token.property,
+.token.deleted {
+  color: #be123c;
+}
+.token.namespace {
+  opacity: 0.7;
+}
